@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Kaggle data is stored in Downloads and symlinked here.
+data/
+
+# Downloaded external outputs and regenerated artifacts.
+external/
+reports/
+submissions/
+
+# Local model/index/cache outputs.
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.faiss
+*.index
+*.parquet
+*.sqlite
+*.db
+

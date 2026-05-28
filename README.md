@@ -21,7 +21,7 @@ Kaggle コンペ `llm-agentic-legal-information-retrieval` 向けの、スイス
   - ファイル:
     - [`reports/reasoned_d_weighted_issue_v4_dynamic.csv`](./reports/reasoned_d_weighted_issue_v4_dynamic.csv)
     - [`reports/reasoned_d_weighted_issue_v4_dynamic_eval.csv`](./reports/reasoned_d_weighted_issue_v4_dynamic_eval.csv)
-- 最終 Kaggle 結果: private leaderboard `20位`（ユーザー申告）
+- 最終 Kaggle 結果: private leaderboard `20位`
 
 実務上の結論は以下です。
 
